@@ -1,0 +1,6 @@
+$ python apigenie_eh_consume.py 3
+[*] Subscribed to 'azure-platform-logs' on apigenie.roarinpenguin.com:9094 as group 'dataplane-k'
+[1] partition=0 offset=178375 key=None value={"time": "2026-05-25T14:24:52.000Z", "resourceId": "/subscriptions/12345678-1234-1234-1234-123456789012/resourceGroups/rg-prod/providers/Microsoft.Compute/virtualMachines/vm-7def15aa", "operationName": "Microsoft.Authorization/policyAssignments/write", "category": "Policy", "level": "Informational"}
+[2] partition=0 offset=178376 key=None value={"time": "2026-05-25T14:24:52.000Z", "tenantId": "REDACTED", "category": "AuditLogs", "operationName": "Add service principal", "operationVersion": "1.0", "resultType": "success", "resultSignature": "None", "correlationId": "REDACTED", "level": "Informational"}
+[3] partition=0 offset=178377 key=None value={"time": "2026-05-25T14:24:52.000Z", "tenantId": "REDACTED", "category": "AuditLogs", "operationName": "Add service principal", "operationVersion": "1.0", "resultType": "success", "resultSignature": "None", "correlationId": "REDACTED", "level": "Informational"}
+[*] Done. Received 3 messages.

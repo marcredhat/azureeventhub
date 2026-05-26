@@ -1,0 +1,7 @@
+$ python azure_eh_amqp_read.py 20 '$Default'
+[*] Reading from mynamespace.servicebus.windows.net/myhub consumer_group='$Default' from start of stream...
+[recv] partition=0 offset=4294967296 seq=1 enqueued=2026-05-26T07:47:17.318000+00:00 body={"idx": 0, "ts": 1779781636.88395, "msg": "hello-amqp-0"}
+[recv] partition=0 offset=4294967416 seq=2 enqueued=2026-05-26T07:47:17.318000+00:00 body={"idx": 1, "ts": 1779781636.88448, "msg": "hello-amqp-1"}
+[recv] partition=0 offset=4294967536 seq=3 enqueued=2026-05-26T07:47:17.318000+00:00 body={"idx": 2, "ts": 1779781636.884587, "msg": "hello-amqp-2"}
+[idle] no events for 15s - closing
+[summary] received=3

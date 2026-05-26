@@ -1,0 +1,6 @@
+$ python azure_eh_amqp_test.py
+[send] dispatched 3 events via AMQP to myhub
+[recv] partition=0 offset=4294967296 seq=1 body={"idx": 0, "ts": 1779781636.88395, "msg": "hello-amqp-0"}
+[recv] partition=0 offset=4294967416 seq=2 body={"idx": 1, "ts": 1779781636.88448, "msg": "hello-amqp-1"}
+[recv] partition=0 offset=4294967536 seq=3 body={"idx": 2, "ts": 1779781636.884587, "msg": "hello-amqp-2"}
+[done] sent=3 received=3

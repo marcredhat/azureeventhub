@@ -1,0 +1,6 @@
+{
+  "appId": "REPLACE-WITH-SP-CLIENT-ID",
+  "password": "REPLACE-WITH-SP-CLIENT-SECRET",
+  "tenant": "REPLACE-WITH-TENANT-ID",
+  "displayName": "dataplane-eh-oauth"
+}
